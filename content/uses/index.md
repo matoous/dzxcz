@@ -13,13 +13,17 @@ One underestimated factor of programming comfort are fonts. Good fonts strike th
 
 ### Shell
 
-I run [Fish](https://fishshell.com/) shell nowadays, it used to be [Zsh](https://www.zsh.org/) and [Oh My Zsh](https://ohmyz.sh/) prior to that. The only plugin that I use is [fzf.fish](https://github.com/PatrickF1/fzf.fish) for history search. For prompt, I use minimal configuration of [Starship](https://starship.rs/) prompt (directory and git information).
+I run [Fish](https://fishshell.com/) shell nowadays, it used to be [Zsh](https://www.zsh.org/) and [Oh My Zsh](https://ohmyz.sh/) prior to that. I use [fzf.fish](https://github.com/PatrickF1/fzf.fish) for searching history, files, and git log, and [fish-abbreviation-tips](https://github.com/Gazorby/fish-abbreviation-tips) to remind me of abbreviations. For prompt, I use a small configuration of [Starship](https://starship.rs/), mostly directory and git information.
+
+### Managing the Setup
+
+[mise](https://mise.jdx.dev/) manages my development tools and their versions. The setup also declares packages, desktop apps, and dotfiles, so most of what makes the laptop mine lives in configuration. I still use [Homebrew](https://brew.sh/) underneath for native packages and apps, but mise is where the authoritative source of all the tools and apps.
 
 ### Editor
 
-{{<picture src="images/terminal.png" alt="Screenshot of my editor - Helix." caption="Screenshot of my editor as of the writing of this page." >}}
+{{<picture src="images/terminal.png" alt="Screenshot of my previous editor - Helix." caption="My old Helix setup." >}}
 
-[Helix](https://github.com/helix-editor/helix) for almost everything, sometimes I spin up [VS Code](https://code.visualstudio.com/) for a specific task. Last I remember it was for a multiline search and replace across a whole project (I couldn't wrap my head around [ast-grep](https://github.com/ast-grep/ast-grep) at that time but got better hand of it since).
+[Mitos](https://github.com/mitos-editor/mitos) for almost everything nowadays. It's a fork of [Helix](https://github.com/helix-editor/helix), which I used before, and keeps the selection-first editing, multiple selections, and built-in language server support.
 
 In university we had free licenses for [JetBrain](https://www.jetbrains.com/) products and I used those when I started programming. For editing in terminal I would use [Nano](https://help.ubuntu.com/community/Nano) and avoid it like the plague. As I needed to edit more and more configuration files and sometimes work remotely I decided to learn working with Vim in February 2021. The learning curve is indeed steep but there's certain level of satisfaction in taming the beast. Around that time [LSP](https://microsoft.github.io/language-server-protocol/) and [Tree-Sitter](https://tree-sitter.github.io/tree-sitter/) were becoming the norm, enabling the full IDE experience in Vim at a cost of 600 lines long configuration file.
 
@@ -27,9 +31,13 @@ As with other tools, I started looking into simplifying the setup. I ditched a f
 
 [Helix](https://github.com/helix-editor/helix) provides similar experience to Vim with one major twist. While in Vim you start with `action` followed by `motion` (e.g. `d3w` to **d**elete 3 **w**ords) Helix follows `selection` -> `action` paradigm inspired by [Kakoune](https://github.com/mawww/kakoune) (if you never header of it, don't worry, I did neither until reading more about Helix). It's striking difference from Vim that takes time to get used to but comes naturally afterward. Second large difference is first-class support for multi-cursor. Where in Vim you would substitute using the `%s/SEARCH/REPLACE/g` command in Helix you select the text (e.g. `%` for whole file), select the pattern in the selection (e.g. `s` followed by the term you are searching for), by confirming the selection you create multiple individual cursor, and you can edit them all at once.
 
-Nothing can be perfect though, development of Helix is moving at a slow pace with features such as plugin support taking years to make it into upstream. On the other hand, the slowness reduces feature creep and contributes to a clean codebase.
+That editing model stayed with me through the move to Mitos. It's hard to go back once you get used to seeing the selection before doing anything to it.
 
-At the moment I am using the [Modus Vivendi](https://protesilaos.com/emacs/modus-themes). A accessible theme, conforming with the highest standard for color contrast between background and foreground values (WCAG AAA) theme by [Protesilaos Stavrou](https://protesilaos.com/) originally built for GNU Emacs.
+At the moment I am using [Warm Burnout](https://github.com/felipefdl/warm-burnout), with light and dark variants configured in both Mitos and Ghostty.
+
+### Codex
+
+I use [Codex](https://developers.openai.com/codex/cli/) in the terminal for code reviews, refactoring, debugging, and finding my way around unfamiliar codebases.
 
 ### Browser
 
@@ -37,7 +45,7 @@ After full circle, going from [Firefox](https://www.mozilla.org/en-US/firefox/ne
 
 ### Raycast
 
-[Raycast](https://www.raycast.com/) launcher is one of my essentials. I started with [Alfred](https://www.alfredapp.com/) but didn't like its UI and the way of writing extensions. It replaced a lot of other apps I previously depended on. Right now, it's free for personal use which I expect to change at one point in the future but I am willing to pay for it. My only hope is that their model won't be subscription based.
+[Raycast](https://www.raycast.com/) launcher is one of my essentials. I started with [Alfred](https://www.alfredapp.com/) but didn't like its UI and the way of writing extensions. It replaced a lot of other apps I previously depended on.
 
 ### iA Writer
 
@@ -47,15 +55,16 @@ For writing posts for this blog and managing [wiki.dzx.cz](https://wiki.dzx.cz) 
 
 - [HTTPie](https://httpie.org/) for HTTP
 - [amber](https://github.com/dalance/amber) for search and replace
+- [ast-grep](https://github.com/ast-grep/ast-grep) for searching and changing code by its structure
 - [bat](https://github.com/sharkdp/bat) - `cat` alternative with colors and more
-- [biff](https://github.com/BurntSushi/biff) for date-time handling on command line
-- [codex](github.com/openai/codex) for running coding agents in terminal
 - [dive](https://github.com/wagoodman/dive) for exploring docker images
 - [doggo](https://github.com/mr-karan/doggo) as a DNS client
 - [dua](https://github.com/Byron/dua-cli) to view disk space usage and delete unwanted data
 - [eza](https://github.com/eza-community/eza) modern alternative to `ls`
+- [fastfetch](https://github.com/fastfetch-cli/fastfetch) for fun
 - [fd](https://github.com/sharkdp/fd) for finding files
 - [fzf](https://github.com/junegunn/fzf)
+- [gh](https://cli.github.com/) for working with GitHub from the terminal
 - [git](https://github.com/git/git) for version control obviously.
 - [htop](https://htop.dev/) - interactive process viewer
 - [hugo](https://github.com/gohugoio/hugo) for static websites
@@ -63,10 +72,9 @@ For writing posts for this blog and managing [wiki.dzx.cz](https://wiki.dzx.cz) 
 - [jq](https://stedolan.github.io/jq/) for JSON
 - [k9s](https://github.com/derailed/k9s) for managing kubernetes stuff
 - [kubectx](https://github.com/ahmetb/kubectx) to switch between kube contexts
-- [neofetch](https://github.com/dylanaraps/neofetch) for fun
-- [ouch](https://github.com/ouch-org/ouch) for painless compression and decompression in the terminal
 - [pandoc](https://github.com/jgm/pandoc) for documents and markdown, convert anything to anything
 - [pgcli](https://www.pgcli.com/) as a better alternative to the default `psql`
+- [procs](https://github.com/dalance/procs) as a more readable `ps`
 - [rg](https://github.com/burntSushi/ripgrep) for code search
 - [rsync](https://linux.die.net/man/1/rsync) for synchronization between machines
 - [trash](https://github.com/ali-rantakari/trash) to not shoot myself in the leg when running `rm`
@@ -77,11 +85,9 @@ For writing posts for this blog and managing [wiki.dzx.cz](https://wiki.dzx.cz) 
 
 - [1Password](https://1password.com/) for passwords management
 - [IINA](https://github.com/iina/iina) for videos
-- [Ice](https://github.com/jordanbaird/Ice) - a menu bar manager for MacOS to keep it nice and tidy.
-- [Itsycal](https://github.com/sfsam/Itsycal) - tiny calendar for menu bar
-- [Maccy](https://maccy.app/) - clipboard manager
-- [balenaEtcher](https://www.balena.io/etcher/) for flashing OS images to SD crds & USB driver
-- [devtoys](https://devtoys.app/) various developer tools for converting formats, images, and much more. Currently testing as a replacement for `boop`.
+- [Ice](https://github.com/jordanbaird/Ice) - a menu bar manager for MacOS to keep it nice and tidy.- [MonitorControl](https://github.com/MonitorControl/MonitorControl) for controlling external display brightness
+- [Obsidian](https://obsidian.md/) for notes and documents
+- [OrbStack](https://orbstack.dev/) for running Docker containers locally
 
 ## Mac Setup
 
@@ -108,16 +114,11 @@ Typing on [HHKB Pro Hybrid](https://hhkeyboard.us/hhkb/pro-hybrid) since 2025. T
 
 ### The Bag
 
-Currently I use [Thule Aion 40l](https://www.thule.com/luggage/carry-on-luggage/thule-aion-travel-backpack-40l-_-3204724)
-as my every day carry. It's big, sturdy, ideal when you want to bring clothes and shoes to go for a run after work and
-still buy the groceries on your way home. 40l initially seemed like an excesive volume for an every-day
-back pack but now I would hardly go for anything smaller.
+Nowadays I use the [Aer Day Pack 3 X-Pac](https://aersf.com/collections/tech-collection/products/day-pack-3-x-pac?country=DE) as my everyday carry. At 14l it's quite a change from the 40l backpack I used before.
 
-Previously I used [The Backpack Pro](https://eu.dbjourney.com/collections/backpacks/products/the-backpack-pro) by Db
-which wasn't bad but I had my complains. Thule was definitely an improvement although the number of internal compartements
-seems to be excessive in comparison to Db. On the other hand, the main pocket doesn't open on it's own when heavily loaded.
+Previously I used [Thule Aion 40l](https://www.thule.com/luggage/carry-on-luggage/thule-aion-travel-backpack-40l-_-3204724). Big, sturdy, with room for clothes and shoes for a run after work and groceries on the way home. Before that it was [The Backpack Pro](https://eu.dbjourney.com/collections/backpacks/products/the-backpack-pro) by Db, which wasn't bad but I had my complaints. Thule was an improvement, especially the main pocket not opening on its own when heavily loaded.
 
-### Everyday carry
+### Everyday Carry
 
 - [_Book_]({{< ref "/books" >}}). I Always carry at least one around[^books], most of the time non-fiction books about
   software engineering, economics, statistics, or thinking. Sometimes I also read fiction but I tend to get very excited
@@ -146,10 +147,6 @@ seems to be excessive in comparison to Db. On the other hand, the main pocket do
 - [Moleskin Hard Cover A4 notebook](https://www.moleskine.com/en-us/shop/notebooks/the-original/classic-notebook-black-8053853602848.html)
 - [Aesop Resurrection Aromatique Hand Balm](https://www.aesop.com/de/en/p/body-hand/hand/resurrection-aromatique-hand-balm/)
 - [Fisherman's Friend](https://fishermansfriend.com/en) mints for fresh breath. Most of the time the Raspberry flavour.
-
-[^preparedness_paradox]: [Preparedness Paradox](https://en.wikipedia.org/wiki/Preparedness_paradox)
-[^books]: My friends will know that _at least one_ usually means around 5 with the completely invalid argument behind it being "In case I finished one, I want to have a backup". On the other hand, my bag is sufficiently large to fit them all, it's only manifesting on the weight of it.
-
 
 ## Sports
 
@@ -192,7 +189,7 @@ I tend to keep running shoes for 600km - 1000km depending on their condition.
 
 I am slowly iterating towards have a few brands that have consistently good products that I like. In general I aim for brands with good reputation[^patagonia] [^asket] even if that means paying premium. My woredrobe consistent mostly of plain, logo-less clothing
 
-### T-shirts
+### T-Shirts
 
 All plain in tame colors, from [Asket](https://www.asket.com/us), [Zagh](https://myzagh.cz/en) (a Czech brand), [Pangaia](https://eu.pangaia.com/), and ocassionally [Zara](https://www.zara.com/). Recently I am a fan of the oversized and skater fit.
 
@@ -202,3 +199,5 @@ All my pants at the moment are from [Lululemon](https://shop.lululemon.com/) and
 
 [^patagonia]: [Patagonia founder just donated the entire company, worth $3 billion, to fight climate change](https://www.cnbc.com/2022/09/14/patagonia-founder-donates-entire-company-to-fight-climate-change.html)
 [^asket]: [Asket - Transparency](https://www.asket.com/us/transparency)
+[^preparedness_paradox]: [Preparedness Paradox](https://en.wikipedia.org/wiki/Preparedness_paradox)
+[^books]: My friends will know that _at least one_ usually means around 5 with the completely invalid argument behind it being "In case I finished one, I want to have a backup". The backup books tend to make themselves known by the weight of the bag.
