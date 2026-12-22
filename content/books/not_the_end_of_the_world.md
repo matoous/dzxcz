@@ -3,8 +3,8 @@ book_title: 'Not the End of the World: How We Can Be the First Generation to Bui
   a Sustainable Planet'
 date: 2024-12-01
 draft: false
-isbn10: 031653675X
-isbn13: '9781784745004'
+isbn10: '1784745014'
+isbn13: '9781784745011'
 slug: not_the_end_of_the_world
 tags:
 - environment
@@ -26,9 +26,8 @@ Secondly, while there's room for more optimism than many people have, we still n
 
 Lastly, a topic which unfortunately doesn't get a lot of space in the book, we are at the mercy of policy makers and governments in many regards. It's important to advocate and vote for people that can make changes _higher up_ and we might just have a chance to be the first _truly_ sustainable generation.
 
-The optimism in _Not the End of the World_ in infectious and reminds me of [Enlightement Now]({{< ref "/books/enlightement_now" >}}) by Steven Pinker. On the other hand, there are organizations advocating for policies and laws that align with Hannas ideas but to no avail. The established incentives often contradict what's best for the planet and fighting against oil companies with billion budgets for lobbying and teams of lawyers on retainer is an uphill battle. I don't think there is an easy solution and _Not the End of the World_ doesn't provide an answer either, the best one can do is small steps on personal level and to vote for people that care about the future generations. 
+The optimism in _Not the End of the World_ in infectious and reminds me of [Enlightement Now]({{< ref "/books/enlightement_now" >}}) by Steven Pinker. On the other hand, there are organizations advocating for policies and laws that align with Hannas ideas but to no avail. The established incentives often contradict what's best for the planet and fighting against oil companies with billion budgets for lobbying and teams of lawyers on retainer is an uphill battle. I don't think there is an easy solution and _Not the End of the World_ doesn't provide an answer either, the best one can do is small steps on personal level and to vote for people that care about the future generations.
 
 ---
 
 If you find these topics interesting _Our World in Data_ has a daily data insight and biweekly digest newsletter that you can subscribe to on [ourworldindata.org](https://ourworldindata.org/). Alternatively, both can be accessed as an RSS feed.
-
