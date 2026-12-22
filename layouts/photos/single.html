@@ -6,7 +6,7 @@
   {{ partial "head.html" . }}
   {{ end }}
   <style>
-    {{ $style := resources.Get "css/photos.scss" | toCSS | minify | fingerprint }}
+    {{ $style := resources.Get "css/photos.css" | minify | fingerprint }}
     {{ $style.Content | safeCSS }}
   </style>
   {{block "addscripts" . }}

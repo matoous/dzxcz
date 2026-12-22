@@ -13,7 +13,7 @@
 {{ end -}}
 <link rel="icon" type="image/x-icon" href="{{ "favicon.png" | relURL }}">
 <style>
-  {{ $style := resources.Get "css/main.scss" | toCSS | minify }}
+  {{ $style := resources.Get "css/main.css" | minify }}
   {{ $style.Content | safeCSS }}
 </style>
 <style>
