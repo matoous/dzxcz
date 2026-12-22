@@ -1,5 +1,5 @@
 baseURL: "https://dzx.cz/"
-languageCode: "en-US"
+locale: "en-US"
 title: "Matouš Dzivjak"
 author:
   name: "Matouš Dzivjak"
